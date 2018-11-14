@@ -4,6 +4,7 @@
 
 Este legendario dragón es una poderosa máquina de destrucción. Virtualmente invencible, muy pocos se han enfrentado a esta impresionante criatura y han vivido para contarlo.
 
+Nivel 8
 
 Tipo | Atributo
 ------------ | -------------
@@ -12,3 +13,5 @@ Dragón | Luz
 Ataque | Defensa
 ------------ | -------------
 3000 | 2500
+
+[Más información](http://es.yugioh.wikia.com/wiki/Mago_Oscuro)
