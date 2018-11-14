@@ -14,4 +14,4 @@ Ataque | Defensa
 ------------ | -------------
 3000 | 2500
 
-[Más información](http://es.yugioh.wikia.com/wiki/Mago_Oscuro)
+[Más información](http://es.yugioh.wikia.com/wiki/Drag%C3%B3n_Blanco_de_Ojos_Azules)
