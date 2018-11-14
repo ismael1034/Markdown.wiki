@@ -4,6 +4,7 @@
 
 El más grande de los magos en cuanto al ataque y la defensa.
 
+Nivel 7
 
 Tipo | Atributo
 ------------ | -------------
