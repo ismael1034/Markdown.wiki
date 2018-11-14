@@ -1,6 +1,6 @@
 ![](https://github.com/ismael1034/Markdown/blob/master/Imagen/Foto_mago_oscuro.jpg)
 
-*Descripcion*
+**Descripción**
 
 El más grande de los magos en cuanto al ataque y la defensa.
 
