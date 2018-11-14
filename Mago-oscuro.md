@@ -7,7 +7,7 @@ El más grande de los magos en cuanto al ataque y la defensa.
 
 Tipo | Atributo
 ------------ | -------------
-Lanzador de conjuros | oscuridad
+Lanzador de conjuros | Oscuridad
 
 Ataque | Defensa
 ------------ | -------------
