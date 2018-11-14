@@ -1,3 +1,6 @@
+![](https://github.com/ismael1034/Markdown/blob/master/Imagen/Logo_Yu-Gi-Oh.png)
+
+
 ![](https://github.com/ismael1034/Markdown/blob/master/Imagen/Foto_mago_oscuro.jpg)
 
 **Descripción**
