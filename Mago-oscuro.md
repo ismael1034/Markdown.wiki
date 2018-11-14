@@ -8,4 +8,7 @@ El más grande de los magos en cuanto al ataque y la defensa.
 Tipo | Atributo
 ------------ | -------------
 Lanzador de conjuros | oscuridad
-Contenido celda 1 | Contenido celda 2
+
+Ataque | Defensa
+------------ | -------------
+2500 | 2100
